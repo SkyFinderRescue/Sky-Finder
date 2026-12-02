@@ -192,9 +192,9 @@ print('Sky Finder pilot status legend checks: PASS')
 
 # Do not let selecting a pilot mask its track-age / HELP status color.
 # Selection may emphasize the outline or scale, never replace the canopy fill.
-selected_canopy = re.search(r"\\.pilotParaglider\\.selected \\.pgCanopy\\{([^}]*)\\}", html)
+selected_canopy = re.search(r"\.pilotParaglider\.selected \.pgCanopy\{([^}]*)\}", html)
 assert selected_canopy, "Selected pilot canopy style missing"
-assert not re.search(r"(?:^|;)\\s*fill\\s*:", selected_canopy.group(1)), "Selection masks pilot status color"
+assert not re.search(r"(?:^|;)\s*fill\s*:", selected_canopy.group(1)), "Selection masks pilot status color"
 for status, color in [("stale", "#8998aa"), ("warn", "#f4b326"), ("help", "#d90429")]:
     assert f".pilotParaglider.{status} .pgCanopy{{fill:{color}" in html, f"{status} status color changed"
 print("Sky Finder selection status-color regression checks: PASS")
