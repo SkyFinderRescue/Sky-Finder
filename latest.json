@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "source": "XCFind",
+  "source_url": "https://xcfind.paraglide.us/map.html?id=16",
+  "source_endpoint": "https://xcfind.paraglide.us/getmessagesjson.php?groupId=16&dateRange=2",
+  "group_id": 16,
+  "window_hours": 48,
+  "fetched_at": "2026-12-05T19:33:52Z",
+  "fetched_at_epoch": 1796499232,
+  "pilot_count": 12,
+  "pilots": [
+    {
+      "name": "Jake Dalton",
+      "pilot_id": "3103",
+      "timestamp": 1796498580,
+      "lat": 19.021046,
+      "lng": -100.075706,
+      "type": "0",
+      "alt_ft": 7765
+    },
+    {
+      "name": "Jeremy Durazo",
+      "pilot_id": "3049",
+      "timestamp": 1796498505,
+      "lat": 19.011658,
+      "lng": -100.080086,
+      "type": "0",
+      "alt_ft": 8017
+    },
+    {
+      "name": "Austin Cantrell",
+      "pilot_id": "1854",
+      "timestamp": 1796498160,
+      "lat": 48.754761,
+      "lng": -114.584572,
+      "type": "0",
+      "alt_ft": 5893
+    },
+    {
+      "name": "Austin",
+      "pilot_id": "1236",
+      "timestamp": 1796458830,
+      "lat": -33.718994,
+      "lng": 19.071772,
+      "type": "0",
+      "alt_ft": 2510
+    },
+    {
+      "name": "Christopher Garcia",
+      "pilot_id": "1449",
+      "timestamp": 1796458590,
+      "lat": -33.718941,
+      "lng": 19.071558,
+      "type": "0",
+      "alt_ft": 2495
+    },
+    {
+      "name": "Ken Cote (I)",
+      "pilot_id": "2071",
+      "timestamp": 1796428050,
+      "lat": 32.875137,
+      "lng": -116.849899,
+      "type": "0",
+      "alt_ft": 1757
+    },
+    {
+      "name": "Dan Zaslavsky",
+      "pilot_id": "1813",
+      "timestamp": 1796420985,
+      "lat": 37.912304,
+      "lng": -122.23468,
+      "type": "0",
+      "alt_ft": 496
+    },
+    {
+      "name": "Ben Horton",
+      "pilot_id": "1857",
+      "timestamp": 1796419590,
+      "lat": 24.271362,
+      "lng": -111.327599,
+      "type": "0",
+      "alt_ft": 134
+    },
+    {
+      "name": "Ben Pedersen-Wedlock",
+      "pilot_id": "1402",
+      "timestamp": 1796413470,
+      "lat": 37.111534,
+      "lng": -117.675331,
+      "type": "0",
+      "alt_ft": 2919
+    },
+    {
+      "name": "Anna Behrens",
+      "pilot_id": "1932",
+      "timestamp": 1796410710,
+      "lat": 37.111496,
+      "lng": -117.675163,
+      "type": "0",
+      "alt_ft": 2861
+    },
+    {
+      "name": "Moon Choi",
+      "pilot_id": "2481",
+      "timestamp": 1796402040,
+      "lat": 28.119581,
+      "lng": -16.741146,
+      "type": "0",
+      "alt_ft": 650
+    },
+    {
+      "name": "Dima Borodin",
+      "pilot_id": "3074",
+      "timestamp": 1796333535,
+      "lat": 3.658886,
+      "lng": -76.245865,
+      "type": "0",
+      "alt_ft": 3555
+    }
+  ]
+}
