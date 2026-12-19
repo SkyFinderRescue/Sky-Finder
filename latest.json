@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "source": "XCFind",
+  "source_url": "https://xcfind.paraglide.us/map.html?id=16",
+  "source_endpoint": "https://xcfind.paraglide.us/getmessagesjson.php?groupId=16&dateRange=2",
+  "group_id": 16,
+  "window_hours": 48,
+  "fetched_at": "2026-12-19T08:28:04Z",
+  "fetched_at_epoch": 1797668884,
+  "pilot_count": 15,
+  "pilots": [
+    {
+      "name": "David Patterson",
+      "pilot_id": "1904",
+      "timestamp": 1797635265,
+      "lat": 34.463165,
+      "lng": -119.685249,
+      "type": "0",
+      "alt_ft": 1764
+    },
+    {
+      "name": "Ryan Tuttle",
+      "pilot_id": "3125",
+      "timestamp": 1797627075,
+      "lat": 19.041861,
+      "lng": -100.1045,
+      "type": "0",
+      "alt_ft": 5811
+    },
+    {
+      "name": "Austin",
+      "pilot_id": "1236",
+      "timestamp": 1797625410,
+      "lat": 34.416336,
+      "lng": -119.67334,
+      "type": "0",
+      "alt_ft": 8
+    },
+    {
+      "name": "Andrew Karnowski",
+      "pilot_id": "2912",
+      "timestamp": 1797625200,
+      "lat": 34.457577,
+      "lng": -119.766533,
+      "type": "0",
+      "alt_ft": 449
+    },
+    {
+      "name": "Chris Diebold",
+      "pilot_id": "2238",
+      "timestamp": 1797625095,
+      "lat": 40.631313,
+      "lng": -111.180672,
+      "type": "0",
+      "alt_ft": 7093
+    },
+    {
+      "name": "Dilan Benedetti",
+      "pilot_id": "1829",
+      "timestamp": 1797625065,
+      "lat": 34.416294,
+      "lng": -119.673409,
+      "type": "0",
+      "alt_ft": 1
+    },
+    {
+      "name": "Travis Kool",
+      "pilot_id": "2951",
+      "timestamp": 1797624450,
+      "lat": 34.416378,
+      "lng": -119.673363,
+      "type": "0",
+      "alt_ft": 1
+    },
+    {
+      "name": "Eric Wilcox",
+      "pilot_id": "3124",
+      "timestamp": 1797547065,
+      "lat": 37.391903,
+      "lng": -118.314621,
+      "type": "0",
+      "alt_ft": 4110
+    },
+    {
+      "name": "Scott Harding",
+      "pilot_id": "163",
+      "timestamp": 1797546885,
+      "lat": 41.259884,
+      "lng": -123.331429,
+      "type": "0",
+      "alt_ft": 1050
+    },
+    {
+      "name": "Kari Castle",
+      "pilot_id": "107",
+      "timestamp": 1797545640,
+      "lat": 37.391956,
+      "lng": -118.31443,
+      "type": "0",
+      "alt_ft": 4156
+    },
+    {
+      "name": "Tonia Fox",
+      "pilot_id": "2207",
+      "timestamp": 1797545580,
+      "lat": 42.248245,
+      "lng": -123.025909,
+      "type": "2",
+      "alt_ft": 1634
+    },
+    {
+      "name": "Edward Conover",
+      "pilot_id": "1768",
+      "timestamp": 1797543780,
+      "lat": 42.248074,
+      "lng": -123.025932,
+      "type": "0",
+      "alt_ft": 1674
+    },
+    {
+      "name": "Chris McKellar",
+      "pilot_id": "2566",
+      "timestamp": 1797543525,
+      "lat": 34.416656,
+      "lng": -119.670769,
+      "type": "0",
+      "alt_ft": 308
+    },
+    {
+      "name": "Patricia Connor",
+      "pilot_id": "2727",
+      "timestamp": 1797539115,
+      "lat": 34.41642,
+      "lng": -119.673172,
+      "type": "0",
+      "alt_ft": -6
+    },
+    {
+      "name": "Todd Quigley",
+      "pilot_id": "2527",
+      "timestamp": 1797538425,
+      "lat": 34.415047,
+      "lng": -119.672546,
+      "type": "0",
+      "alt_ft": 623
+    }
+  ]
+}
