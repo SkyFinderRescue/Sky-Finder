@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "source": "XCFind",
+  "source_url": "https://xcfind.paraglide.us/map.html?id=16",
+  "source_endpoint": "https://xcfind.paraglide.us/getmessagesjson.php?groupId=16&dateRange=2",
+  "group_id": 16,
+  "window_hours": 48,
+  "fetched_at": "2026-12-26T14:05:26Z",
+  "fetched_at_epoch": 1798293926,
+  "pilot_count": 21,
+  "pilots": [
+    {
+      "name": "Kyle Correia",
+      "pilot_id": "2773",
+      "timestamp": 1798282275,
+      "lat": 33.16383,
+      "lng": -117.190758,
+      "type": "0",
+      "alt_ft": 711
+    },
+    {
+      "name": "Steven Yang",
+      "pilot_id": "3187",
+      "timestamp": 1798253895,
+      "lat": 33.72382,
+      "lng": -117.752563,
+      "type": "0",
+      "alt_ft": 214
+    },
+    {
+      "name": "Katherine Bristow",
+      "pilot_id": "2218",
+      "timestamp": 1798250910,
+      "lat": -44.671806,
+      "lng": 169.070984,
+      "type": "0",
+      "alt_ft": 1097
+    },
+    {
+      "name": "Alex Gray",
+      "pilot_id": "1714",
+      "timestamp": 1798250610,
+      "lat": -44.67205,
+      "lng": 169.070084,
+      "type": "0",
+      "alt_ft": 1179
+    },
+    {
+      "name": "Tommy Futral",
+      "pilot_id": "2327",
+      "timestamp": 1798249920,
+      "lat": 36.600681,
+      "lng": -121.88224,
+      "type": "0",
+      "alt_ft": -32
+    },
+    {
+      "name": "Christian Koepenick",
+      "pilot_id": "2350",
+      "timestamp": 1798239525,
+      "lat": 34.40136,
+      "lng": -119.305298,
+      "type": "0",
+      "alt_ft": 475
+    },
+    {
+      "name": "Jiri Rutner",
+      "pilot_id": "1642",
+      "timestamp": 1798238595,
+      "lat": 32.874035,
+      "lng": -116.850197,
+      "type": "0",
+      "alt_ft": 1302
+    },
+    {
+      "name": "Jerome Mertens",
+      "pilot_id": "1049",
+      "timestamp": 1798237965,
+      "lat": 32.989807,
+      "lng": -117.125526,
+      "type": "0",
+      "alt_ft": 866
+    },
+    {
+      "name": "Chris Lorimer",
+      "pilot_id": "1840",
+      "timestamp": 1798237695,
+      "lat": 34.529957,
+      "lng": -119.251076,
+      "type": "0",
+      "alt_ft": 3363
+    },
+    {
+      "name": "Ken Cote (I)",
+      "pilot_id": "2071",
+      "timestamp": 1798237440,
+      "lat": 32.874035,
+      "lng": -116.850266,
+      "type": "0",
+      "alt_ft": 1296
+    },
+    {
+      "name": "Moon Choi",
+      "pilot_id": "2481",
+      "timestamp": 1798231605,
+      "lat": 19.183565,
+      "lng": -100.127701,
+      "type": "0",
+      "alt_ft": 5836
+    },
+    {
+      "name": "Kevin Fawcett",
+      "pilot_id": "2042",
+      "timestamp": 1798230555,
+      "lat": 32.988995,
+      "lng": -117.12368,
+      "type": "0",
+      "alt_ft": 1043
+    },
+    {
+      "name": "Ben Horton",
+      "pilot_id": "1857",
+      "timestamp": 1798153170,
+      "lat": 26.234331,
+      "lng": -112.395004,
+      "type": "0",
+      "alt_ft": -12
+    },
+    {
+      "name": "Muuo Wambua",
+      "pilot_id": "2901",
+      "timestamp": 1798150140,
+      "lat": 37.794376,
+      "lng": -122.255753,
+      "type": "0",
+      "alt_ft": 28
+    },
+    {
+      "name": "Matthew Matera",
+      "pilot_id": "2591",
+      "timestamp": 1798150095,
+      "lat": 33.645985,
+      "lng": -117.356148,
+      "type": "0",
+      "alt_ft": 1241
+    },
+    {
+      "name": "Dan Zaslavsky",
+      "pilot_id": "1813",
+      "timestamp": 1798149743,
+      "lat": 37.971432,
+      "lng": -122.203163,
+      "type": "2",
+      "alt_ft": 698
+    },
+    {
+      "name": "Ron Davis",
+      "pilot_id": "1305",
+      "timestamp": 1798149480,
+      "lat": 32.989925,
+      "lng": -117.125374,
+      "type": "0",
+      "alt_ft": 765
+    },
+    {
+      "name": "Willy Dydo",
+      "pilot_id": "1399",
+      "timestamp": 1798148640,
+      "lat": 34.407558,
+      "lng": -119.550392,
+      "type": "0",
+      "alt_ft": -6
+    },
+    {
+      "name": "Razi Alon",
+      "pilot_id": "1853",
+      "timestamp": 1798147065,
+      "lat": 37.566151,
+      "lng": -121.954399,
+      "type": "0",
+      "alt_ft": 134
+    },
+    {
+      "name": "Jeff Becker",
+      "pilot_id": "2069",
+      "timestamp": 1798146030,
+      "lat": 34.416325,
+      "lng": -119.673325,
+      "type": "0",
+      "alt_ft": 1
+    },
+    {
+      "name": "Jamie Bishop",
+      "pilot_id": "2509",
+      "timestamp": 1798144935,
+      "lat": 34.416283,
+      "lng": -119.672569,
+      "type": "0",
+      "alt_ft": -12
+    }
+  ]
+}
