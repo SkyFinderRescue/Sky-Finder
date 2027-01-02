@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "source": "XCFind",
+  "source_url": "https://xcfind.paraglide.us/map.html?id=16",
+  "source_endpoint": "https://xcfind.paraglide.us/getmessagesjson.php?groupId=16&dateRange=2",
+  "group_id": 16,
+  "window_hours": 48,
+  "fetched_at": "2027-01-02T14:21:57Z",
+  "fetched_at_epoch": 1798899717,
+  "pilot_count": 8,
+  "pilots": [
+    {
+      "name": "Alex Gray",
+      "pilot_id": "1714",
+      "timestamp": 1798853100,
+      "lat": -44.275536,
+      "lng": 169.594574,
+      "type": "0",
+      "alt_ft": 2846
+    },
+    {
+      "name": "Katherine Bristow",
+      "pilot_id": "2218",
+      "timestamp": 1798849485,
+      "lat": -44.276062,
+      "lng": 169.596786,
+      "type": "0",
+      "alt_ft": 2702
+    },
+    {
+      "name": "Jade San Angel",
+      "pilot_id": "2735",
+      "timestamp": 1798848720,
+      "lat": -44.274117,
+      "lng": 169.57608,
+      "type": "0",
+      "alt_ft": 4803
+    },
+    {
+      "name": "Jamie Bishop",
+      "pilot_id": "2509",
+      "timestamp": 1798847400,
+      "lat": 19.042042,
+      "lng": -100.104378,
+      "type": "0",
+      "alt_ft": 5803
+    },
+    {
+      "name": "Konstantin Alexeyev",
+      "pilot_id": "1065",
+      "timestamp": 1798842480,
+      "lat": 39.488995,
+      "lng": -106.174431,
+      "type": "1",
+      "alt_ft": 10509
+    },
+    {
+      "name": "Tommy Futral",
+      "pilot_id": "2327",
+      "timestamp": 1798836048,
+      "lat": 19.183479,
+      "lng": -100.127701,
+      "type": "2",
+      "alt_ft": 6034
+    },
+    {
+      "name": "Moon Choi",
+      "pilot_id": "2481",
+      "timestamp": 1798833405,
+      "lat": 19.024801,
+      "lng": -100.121971,
+      "type": "0",
+      "alt_ft": 5000
+    },
+    {
+      "name": "Jeremy Spiegel",
+      "pilot_id": "3138",
+      "timestamp": 1798755000,
+      "lat": 37.902969,
+      "lng": -122.653618,
+      "type": "0",
+      "alt_ft": -32
+    }
+  ]
+}
